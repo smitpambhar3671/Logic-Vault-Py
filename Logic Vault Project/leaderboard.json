@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Ravi",
+    "escape_time": 2,
+    "date": "20-12-2026"
+  },
+  {
+    "name": "Meera",
+    "escape_time": 13,
+    "date": "20-12-2026"
+  },
+  {
+    "name": "Kabir",
+    "escape_time": 24,
+    "date": "20-12-2026"
+  },
+  {
+    "name": "Sana",
+    "escape_time": 34,
+    "date": "20-12-2026"
+  },
+  {
+    "name": "Dev",
+    "escape_time": 45,
+    "date": "20-12-2026"
+  },
+  {
+    "name": "Asha",
+    "escape_time": 24,
+    "date": "20-12-2026"
+  }
+]
